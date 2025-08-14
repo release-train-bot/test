@@ -10,6 +10,118 @@
       "dark": "Dark",
       "light": "Light",
       "system": "System"
+    },
+    "AppHeader": {
+      "appName": "AppName",
+      "features": "Features",
+      "faq": "FAQ",
+      "contact": "Contact"
+    },
+    "AppHero": {
+      "title": "Your All-in-One Solution",
+      "subtitle": "A powerful platform that works seamlessly across mobile, web, and desktop. Simplify your workflow and boost productivity.",
+      "primaryAction": "Get Started",
+      "secondaryAction": "Learn More",
+      "imagePlaceholder": "App Screenshot"
+    },
+    "AppDownloadActions": {
+      "title": "Download Now",
+      "subtitle": "Available on all your favorite platforms. Download and start using our app today.",
+      "downloadFromAppStore": "Download from App Store",
+      "downloadFromGooglePlay": "Download from Google Play",
+      "downloadFromGithub": "Download from GitHub",
+      "openInBrowser": "Open in Browser",
+      "allPlatforms": "Available on all platforms",
+      "ios": "iOS",
+      "iosDescription": "For iPhone and iPad devices. Download from the App Store.",
+      "android": "Android",
+      "androidDescription": "For Android phones and tablets. Get it on Google Play.",
+      "desktop": "Desktop",
+      "desktopDescription": "For Windows, macOS, and Linux. Download from GitHub.",
+      "web": "Web App",
+      "webDescription": "Use directly in your browser. No installation required.",
+      "appStore": "App Store",
+      "googlePlay": "Google Play",
+      "github": "GitHub",
+      "openWeb": "Open Web App"
+    },
+    "AppFeatures": {
+      "title": "Key Features",
+      "subtitle": "Discover what makes our platform stand out from the competition",
+      "features": {
+        "crossPlatform": {
+          "title": "Cross-Platform",
+          "description": "Use our app on any device - mobile, desktop, or web. Your data syncs seamlessly across all platforms."
+        },
+        "security": {
+          "title": "Advanced Security",
+          "description": "Your data is protected with end-to-end encryption and advanced security protocols."
+        },
+        "performance": {
+          "title": "Lightning Fast",
+          "description": "Optimized for speed and efficiency, our app performs flawlessly even with large datasets."
+        },
+        "sync": {
+          "title": "Cloud Sync",
+          "description": "All your data is automatically backed up and synced across all your devices."
+        },
+        "notifications": {
+          "title": "Smart Notifications",
+          "description": "Stay updated with intelligent notifications that matter to you."
+        },
+        "customization": {
+          "title": "Customizable",
+          "description": "Personalize the app to match your workflow and preferences."
+        }
+      }
+    },
+    "AppFAQ": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Find answers to common questions about our platform",
+      "faqs": {
+        "pricing": {
+          "question": "What are the pricing options?",
+          "answer": "We offer flexible pricing plans including a free tier for basic usage, a premium plan for advanced features, and an enterprise plan for large organizations. All plans come with a 14-day free trial."
+        },
+        "dataPrivacy": {
+          "question": "How is my data protected?",
+          "answer": "We take data privacy seriously. All data is encrypted both in transit and at rest. We never share your information with third parties without your explicit consent, and you can export or delete your data at any time."
+        },
+        "compatibility": {
+          "question": "Which platforms are supported?",
+          "answer": "Our app works on iOS, Android, Windows, macOS, Linux, and all modern web browsers. We're constantly expanding our platform support to ensure you can use our app wherever you are."
+        },
+        "updates": {
+          "question": "How often do you release updates?",
+          "answer": "We release major feature updates quarterly, with smaller improvements and bug fixes released monthly. All updates are free for existing users and are automatically applied to ensure you always have the latest version."
+        },
+        "offline": {
+          "question": "Can I use the app offline?",
+          "answer": "Yes, our mobile and desktop apps support offline mode. You can continue working without an internet connection, and your changes will automatically sync when you're back online."
+        },
+        "support": {
+          "question": "How can I get support?",
+          "answer": "We offer 24/7 support through chat, email, and our community forum. Premium and enterprise customers also get access to dedicated support representatives and priority response times."
+        }
+      }
+    },
+    "AppFooter": {
+      "companyName": "AppName",
+      "companyDescription": "We build innovative software solutions that help businesses and individuals work more efficiently across all platforms.",
+      "quickLinks": "Quick Links",
+      "contactUs": "Contact Us",
+      "contactEmail": "info@appname.com",
+      "contactPhone": "+1 (555) 123-4567",
+      "contactAddress": "123 Tech Street, San Francisco, CA 94107, USA",
+      "copyright": "All rights reserved.",
+      "links": {
+        "about": "About Us",
+        "features": "Features",
+        "pricing": "Pricing",
+        "faq": "FAQ",
+        "blog": "Blog",
+        "careers": "Careers"
+      }
     }
   },
   "features": {

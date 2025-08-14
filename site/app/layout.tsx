@@ -18,7 +18,7 @@ export default async function RootLayout(props: { children: React.ReactNode }) {
   return (
     <html lang={locale} suppressHydrationWarning>
     <body>
-    <InitColorSchemeScript attribute="data" defaultMode="dark"/>
+    <InitColorSchemeScript attribute="data" />
     <NextIntlClientProvider>
       <AppRouterCacheProvider>
         <ThemeProvider theme={theme}>
