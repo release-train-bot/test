@@ -34,7 +34,7 @@ jobs:
           gemini -p "Write a short description of a Kotlin Multiplatform project" > gemini-outputs/project-description.txt
           
           # Generate code with Gemini
-          gemini generate text "Write a simple Kotlin function that calculates factorial" > gemini-outputs/factorial-function.txt
+          gemini -p "Write a simple Kotlin function that calculates factorial" > gemini-outputs/factorial-function.txt
           
           # Display the generated outputs
           echo "Generated outputs:"
