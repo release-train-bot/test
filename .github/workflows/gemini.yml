@@ -1,0 +1,58 @@
+name: Gemini
+
+on:
+  push:
+    branches:
+      - gemini
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gemini-cli:
+    runs-on: ubuntu-latest
+    container:
+      image: node:20
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Install Gemini CLI
+        run: npm install -g @gemini-ai/cli
+
+      - name: Execute Gemini Commands
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          echo "Running Gemini CLI commands..."
+          # Configure Gemini CLI with API key
+          gemini config set api_key $GEMINI_API_KEY
+          
+          # Create output directory
+          mkdir -p gemini-outputs
+          
+          # List Gemini models
+          gemini models list > gemini-outputs/models-list.txt
+          
+          # Generate text with Gemini
+          gemini generate text "Write a short description of a Kotlin Multiplatform project" --model gemini-pro > gemini-outputs/project-description.txt
+          
+          # Generate code with Gemini
+          gemini generate text "Write a simple Kotlin function that calculates factorial" --model gemini-pro > gemini-outputs/factorial-function.txt
+          
+          # Display the generated outputs
+          echo "Generated outputs:"
+          cat gemini-outputs/*.txt
+          
+      - name: Upload Gemini Outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: gemini-outputs
+          path: gemini-outputs/
+          retention-days: 7
+          
+      - name: Workflow Summary
+        run: |
+          echo "::notice::Gemini CLI workflow completed successfully"
+          echo "::notice::Generated outputs are available as artifacts"
