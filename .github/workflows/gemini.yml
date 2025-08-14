@@ -31,10 +31,10 @@ jobs:
           mkdir -p gemini-outputs
           
           # Generate text with Gemini
-          gemini -p "Write a short description of a Kotlin Multiplatform project" > gemini-outputs/project-description.txt
+          gemini -p "Write a comprehensive description about this project" -m gemini-2.5-flash > gemini-outputs/project-description.txt
           
           # Generate code with Gemini
-          gemini -p "Write a simple Kotlin function that calculates factorial" > gemini-outputs/factorial-function.txt
+          gemini -p "Write a simple Kotlin function that calculates factorial" -m gemini-2.5-flash > gemini-outputs/factorial-function.txt
           
           # Display the generated outputs
           echo "Generated outputs:"
