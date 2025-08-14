@@ -25,26 +25,15 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          echo "Running Gemini CLI commands..."
-          
-          # Create output directory
-          mkdir -p gemini-outputs
-          
-          # Generate text with Gemini
-          gemini -p "Write a comprehensive description about this project" -m gemini-2.5-flash > gemini-outputs/project-description.txt
-          
-          # Generate code with Gemini
-          gemini -p "Write a simple Kotlin function that calculates factorial" -m gemini-2.5-flash > gemini-outputs/factorial-function.txt
-          
-          # Display the generated outputs
-          echo "Generated outputs:"
-          cat gemini-outputs/*.txt
+          gemini -m gemini-2.5-flash -y -a -p "Given nextjs app inside of site directory. Update its main page to have a button clicking on which will show another page which will display the current date and time and a button to navigate back. Also add icon button on the main page to switch dark-light mode. All changes describe into CHANGES.md file." > log.txt
+          cat log.txt
+          cat CHANGES.md
           
       - name: Upload Gemini Outputs
         uses: actions/upload-artifact@v4
         with:
-          name: gemini-outputs
-          path: gemini-outputs/
+          name: CHANGES.md
+          path: CHANGES.md
           retention-days: 7
           
       - name: Workflow Summary
