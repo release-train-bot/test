@@ -19,27 +19,22 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install Gemini CLI
-        run: npm install -g @gemini-ai/cli
+        run: npm install -g @google/gemini-cli
 
       - name: Execute Gemini Commands
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           echo "Running Gemini CLI commands..."
-          # Configure Gemini CLI with API key
-          gemini config set api_key $GEMINI_API_KEY
           
           # Create output directory
           mkdir -p gemini-outputs
           
-          # List Gemini models
-          gemini models list > gemini-outputs/models-list.txt
-          
           # Generate text with Gemini
-          gemini generate text "Write a short description of a Kotlin Multiplatform project" --model gemini-pro > gemini-outputs/project-description.txt
+          gemini -p "Write a short description of a Kotlin Multiplatform project" > gemini-outputs/project-description.txt
           
           # Generate code with Gemini
-          gemini generate text "Write a simple Kotlin function that calculates factorial" --model gemini-pro > gemini-outputs/factorial-function.txt
+          gemini generate text "Write a simple Kotlin function that calculates factorial" > gemini-outputs/factorial-function.txt
           
           # Display the generated outputs
           echo "Generated outputs:"
